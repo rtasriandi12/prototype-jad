@@ -1,0 +1,16 @@
+# Rahasia (API key, kata sandi)
+.env
+.streamlit/secrets.toml
+
+# Lingkungan Python dan cache
+.venv/
+__pycache__/
+
+# Dibuat otomatis saat program dijalankan
+index/
+hasil/
+*.log
+
+# Dokumen regulasi asli (besar, bisa diunduh ulang)
+data/raw/*.pdf
+data/raw/*.docx

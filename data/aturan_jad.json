@@ -1,0 +1,68 @@
+{
+  "catatan": "Disusun dari Kepmendiktisaintek 39/M/KEP/2026 (Juknis Layanan Pengembangan Profesi dan Karier Dosen), bagian D.1, D.2, D.5, dan D.10. Hanya untuk kenaikan satu jenjang. Validasi bersama tim PAK sebelum dipakai.",
+  "sumber": "D04 - Kepmendiktisaintek 39/M/KEP/2026",
+  "urutan_jabatan": ["Asisten Ahli", "Lektor", "Lektor Kepala", "Profesor"],
+  "urutan_golongan": ["III/a", "III/b", "III/c", "III/d", "IV/a", "IV/b", "IV/c", "IV/d", "IV/e"],
+  "jenjang": {
+    "Lektor": {
+      "pilihan_ak": [200, 300],
+      "proporsi_penelitian_min": 35,
+      "masa_jabatan_min_bulan": 24,
+      "masa_kerja_dosen_min_bulan": null,
+      "pendidikan_minimal": "S2",
+      "golongan_min_pns": "III/b",
+      "perlu_sertifikat_pendidik": false,
+      "perlu_syarat_khusus_tambahan": false,
+      "syarat_khusus": "lektor",
+      "uraian_syarat_khusus": "1 artikel jurnal nasional terakreditasi minimal peringkat 4 sebagai penulis pertama, atau jurnal internasional bereputasi minimal Q4 dengan SJR > 0,1 atau IF > 0,05 sebagai penulis pertama",
+      "rujukan": {
+        "umum": "Juknis D.1.a (hal. 25-26)",
+        "pangkat_masa": "Juknis D.1.d (hal. 27)",
+        "ak": "Juknis D.10 (hal. 60)",
+        "proporsi": "Juknis D.1.a dan D.2 (hal. 26-28)",
+        "pendidikan": "Juknis B.1 (hal. 7)",
+        "syarat_khusus": "Juknis D.5, Tabel 4 (hal. 31-32, 47)"
+      }
+    },
+    "Lektor Kepala": {
+      "pilihan_ak": [400, 550, 700],
+      "proporsi_penelitian_min": 40,
+      "masa_jabatan_min_bulan": 24,
+      "masa_kerja_dosen_min_bulan": null,
+      "pendidikan_minimal": "S2",
+      "golongan_min_pns": "III/d",
+      "perlu_sertifikat_pendidik": false,
+      "perlu_syarat_khusus_tambahan": false,
+      "syarat_khusus": "lektor_kepala",
+      "uraian_syarat_khusus": "1 artikel jurnal internasional bereputasi minimal Q3 dengan SJR > 0,2 atau IF > 0,05, atau jurnal nasional terakreditasi minimal peringkat 2; keduanya sebagai penulis pertama sekaligus korespondensi",
+      "rujukan": {
+        "umum": "Juknis D.1.b (hal. 26)",
+        "pangkat_masa": "Juknis D.1.d (hal. 27)",
+        "ak": "Juknis D.10 (hal. 60)",
+        "proporsi": "Juknis D.1.b dan D.2 (hal. 26-28)",
+        "pendidikan": "Juknis B.1 dan D.4.i (hal. 7, 31)",
+        "syarat_khusus": "Juknis D.5, Tabel 5 (hal. 31-32, 47)"
+      }
+    },
+    "Profesor": {
+      "pilihan_ak": [850, 1050],
+      "proporsi_penelitian_min": 45,
+      "masa_jabatan_min_bulan": null,
+      "masa_kerja_dosen_min_bulan": 120,
+      "pendidikan_minimal": "S3",
+      "golongan_min_pns": "IV/a",
+      "perlu_sertifikat_pendidik": true,
+      "perlu_syarat_khusus_tambahan": true,
+      "syarat_khusus": "profesor",
+      "uraian_syarat_khusus": "2 artikel: (1) jurnal internasional bereputasi minimal Q2 dengan SJR > 0,25 atau IF > 0,05 sebagai penulis pertama sekaligus korespondensi; dan (2) jurnal internasional bereputasi minimal Q3 dengan SJR > 0,2 atau IF > 0,05, atau jurnal nasional terakreditasi peringkat 1, sebagai penulis pertama atau korespondensi",
+      "rujukan": {
+        "umum": "Juknis D.1.c (hal. 26-27)",
+        "pangkat_masa": "Juknis D.1.c.3 dan D.1.d (hal. 26-27)",
+        "ak": "Juknis D.10 (hal. 60)",
+        "proporsi": "Juknis D.1.c dan D.2 (hal. 26-28)",
+        "pendidikan": "Juknis D.1.c.2 (hal. 26)",
+        "syarat_khusus": "Juknis D.5, Tabel 6 (hal. 33-34, 47)"
+      }
+    }
+  }
+}

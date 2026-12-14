@@ -1,0 +1,4 @@
+Letakkan file regulasi (PDF, DOCX, TXT, atau MD) di folder ini.
+Mulai dari satu dokumen dulu, misalnya Juknis Kepmendiktisaintek 39/M/KEP/2026.
+Lalu jalankan: python src/ingest.py ekstrak
+(File yang namanya diawali garis bawah, seperti file ini, tidak ikut diproses.)
